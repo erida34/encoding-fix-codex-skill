@@ -1,0 +1,4 @@
+interface:
+  display_name: "Encoding Fix via Script"
+  short_description: "Use bundled scripts/fix_mojibake.py for mojibake and BOM fixes"
+  default_prompt: "Fix encoding issues only by running the bundled script with `python scripts/fix_mojibake.py ...` or `py -3 scripts/fix_mojibake.py ...`."
